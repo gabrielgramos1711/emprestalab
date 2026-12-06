@@ -1,7 +1,7 @@
 # EmprestaLab
 
 Sistema web para controle de empréstimo de equipamentos de laboratório (notebooks, projetores, cabos).
-Projeto Integrador (opção B), CEUB, Engenharia de Software. Autor: Gabriel Gonçalves Ramos.
+Projeto Integrador, CEUB, Engenharia de Software. Autor: Gabriel Gonçalves Ramos.
 
 ## O que faz
 - Cadastro de equipamentos
