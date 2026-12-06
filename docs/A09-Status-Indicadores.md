@@ -9,8 +9,8 @@ Data-base: **06/12/2026** (véspera da entrega).
 | Regras de negócio com teste | 3 de 3 (RN01, RN02, RN03) | 3 |
 | Testes automatizados | 14 | maior ou igual a 10 |
 | Esforço estimado (PERT) | 22,6 h | |
-| Esforço realizado | [preencher com as horas reais] | |
-| Pipeline (GitHub Actions) | [confirmar se está verde] | verde |
+| Esforço realizado | [2 h (estimativa pessoal, sem registro por tarefa)] | |
+| Pipeline (GitHub Actions) | Verde (workflow "Testes", 14 testes passando) | verde |
 
 ## Situação geral
-Escopo Must entregue e testado. Pendências: Should (RF07, RF08), conferência do pipeline no GitHub e preparação da defesa.
+Escopo Must entregue e testado, com pipeline verde. Pendências: Should (RF07, RF08) e preparação da defesa.
