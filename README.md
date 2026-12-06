@@ -30,4 +30,4 @@ Os testes também rodam no GitHub Actions (`.github/workflows/testes.yml`).
 - `db.py` banco SQLite
 - `templates/`, `static/` páginas e estilo
 - `tests/` testes automatizados
-- `docs/` TAP, EAP, backlog e demais artefatos
+- `docs/` TAP, EAP, backlog, cronograma, RACI, riscos, BPMN, UML, ADRs, roteiros
