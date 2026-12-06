@@ -1,0 +1,8 @@
+{% extends 'base.html' %}{% block conteudo %}
+<h1>Empréstimos</h1><a class="btn" href="{{ url_for('emprestimo_novo') }}">Novo empréstimo</a>
+<div class="card"><table><tr><th>Equipamento</th><th>Pessoa</th><th>Saída</th><th>Prazo</th><th>Situação</th><th></th></tr>
+{% for i in itens %}<tr><td>{{ i.codigo }} · {{ i.equipamento }}</td><td>{{ i.pessoa }}</td><td>{{ i.data_saida }}</td><td>{{ i.prazo }}</td>
+<td><span class="tag {{ i.situacao }}">{{ i.situacao }}</span></td>
+<td>{% if i.situacao != 'devolvido' %}<form method="post" action="{{ url_for('devolver', eid=i.id) }}"><button style="margin:0">Devolver</button></form>{% endif %}</td></tr>
+{% else %}<tr><td colspan="6">Nenhum empréstimo registrado.</td></tr>{% endfor %}</table></div>
+{% endblock %}

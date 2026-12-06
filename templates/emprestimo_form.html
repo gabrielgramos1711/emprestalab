@@ -1,0 +1,11 @@
+{% extends 'base.html' %}{% block conteudo %}
+<div class="card"><h1>Novo empréstimo</h1>
+{% if not disponiveis %}<p>Não há equipamentos disponíveis.</p>{% endif %}
+<form method="post">
+<label>Equipamento<select name="equipamento_id" required>
+{% for e in disponiveis %}<option value="{{ e.id }}">{{ e.codigo }} · {{ e.nome }}</option>{% endfor %}</select></label>
+<label>Pessoa<input name="pessoa" required></label>
+<label>Data de saída<input name="data_saida" type="date" value="{{ hoje }}" required></label>
+<label>Prazo de devolução<input name="prazo" type="date" required></label>
+<button>Registrar</button></form></div>
+{% endblock %}

@@ -1,0 +1,15 @@
+{% extends 'base.html' %}{% block conteudo %}
+<h1>Painel</h1>
+<div class="numeros">
+<div class="card"><b>{{ total_equip }}</b>Equipamentos</div>
+<div class="card"><b>{{ emprestados|length }}</b>Emprestados</div>
+<div class="card"><b>{{ atrasados|length }}</b>Atrasados</div></div>
+<div class="card"><h2>Atrasados</h2>
+{% if atrasados %}<table><tr><th>Equipamento</th><th>Pessoa</th><th>Prazo</th></tr>
+{% for i in atrasados %}<tr><td>{{ i.codigo }} · {{ i.equipamento }}</td><td>{{ i.pessoa }}</td><td>{{ i.prazo }}</td></tr>{% endfor %}</table>
+{% else %}<p>Nenhum empréstimo atrasado.</p>{% endif %}</div>
+<div class="card"><h2>Emprestados no prazo</h2>
+{% if emprestados %}<table><tr><th>Equipamento</th><th>Pessoa</th><th>Prazo</th></tr>
+{% for i in emprestados %}<tr><td>{{ i.codigo }} · {{ i.equipamento }}</td><td>{{ i.pessoa }}</td><td>{{ i.prazo }}</td></tr>{% endfor %}</table>
+{% else %}<p>Nenhum empréstimo em andamento.</p>{% endif %}</div>
+{% endblock %}

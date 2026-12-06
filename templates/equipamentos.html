@@ -1,0 +1,6 @@
+{% extends 'base.html' %}{% block conteudo %}
+<h1>Equipamentos</h1><a class="btn" href="{{ url_for('equipamento_novo') }}">Novo equipamento</a>
+<div class="card"><table><tr><th>Código</th><th>Nome</th><th>Situação</th></tr>
+{% for e in itens %}<tr><td>{{ e.codigo }}</td><td>{{ e.nome }}</td><td><span class="tag {{ e.situacao }}">{{ e.situacao }}</span></td></tr>
+{% else %}<tr><td colspan="3">Nenhum equipamento cadastrado.</td></tr>{% endfor %}</table></div>
+{% endblock %}

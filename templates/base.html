@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="pt-br"><head><meta charset="utf-8">
+<title>EmprestaLab</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body>
+{% if session.usuario %}
+<nav><span class="marca">Empresta<span>Lab</span></span>
+<a href="{{ url_for('painel') }}">Painel</a>
+<a href="{{ url_for('equipamentos') }}">Equipamentos</a>
+<a href="{{ url_for('emprestimos') }}">Empréstimos</a>
+<a href="{{ url_for('logout') }}">Sair ({{ session.usuario }})</a></nav>
+{% endif %}
+<main>
+{% for categoria, texto in get_flashed_messages(with_categories=true) %}
+<div class="msg {{ categoria }}">{{ texto }}</div>{% endfor %}
+{% block conteudo %}{% endblock %}
+</main></body></html>
