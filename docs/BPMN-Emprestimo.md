@@ -21,3 +21,7 @@ Para desenhar no Bizagi. Raias (pools/lanes): **Solicitante** e **Administrador 
 11. Solicitante devolve o equipamento.
 12. Administrador registra a devolução; sistema marca o equipamento como **disponível**.
 13. **Fim:** empréstimo encerrado.
+## Diagrama
+![BPMN do empréstimo](prints/14-bpmn.png)
+
+Diagrama feito no draw.io (diagrams.net) por praticidade, produzindo o mesmo artefato (BPMN 2.0): ver `BPMN-Emprestimo.drawio` e `prints/14-bpmn.png`.
