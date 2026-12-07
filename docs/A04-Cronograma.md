@@ -1,18 +1,15 @@
 # A04 · Cronograma e caminho crítico
 
-| # | Atividade | Dia | Predecessora |
-|---|---|---|---|
-| 1 | Preparar ambiente (Python, venv, Flask) | Sex 04/12 | |
-| 2 | TAP, partes interessadas, EAP | Sex 04/12 | |
-| 3 | Backlog MoSCoW e BPMN | Sex 04/12 | 2 |
-| 4 | Modelo de dados e UML | Sáb 05/12 | 3 |
-| 5 | Implementar MVP (RF01 a RF06) | Sáb 05/12 | 1, 4 |
-| 6 | Testes pytest e GitHub Actions | Sáb 05/12 | 5 |
-| 7 | Artefatos de gestão (A04 a A12) | Dom 06/12 | 3 |
-| 8 | Release v1.0, README, ADRs, retomada | Dom 06/12 | 6 |
-| 9 | Fichas 1 a 10 | Dom 06/12 | 8 |
-| 10 | Ensaio da defesa | Dom 06/12 | 9 |
-| 11 | Entrega e defesa | Seg 07/12 | 10 |
+O projeto roda em **dias corridos**, porque inclui sábado e domingo. Término = início + duração − 1.
+
+| ID | Atividade | Pacote EAP | Predecessora | Início | Duração (dias) | Término | Status |
+|---|---|---|---|---|---|---|---|
+| A | Planejamento: TAP, EAP e backlog MoSCoW | 1.1 · 2 | — | 04/12 | 1 | 04/12 | Concluída |
+| B | Implementar o MVP (RF01 a RF06) e as regras RN01 a RN03 | 4 · 4.1 | A | 05/12 | 1 | 05/12 | Concluída |
+| C | Testes pytest, GitHub Actions e cobertura | 5 | B | 05/12 | 1 | 05/12 | Concluída |
+| D | BPMN, UML e artefatos de gestão A01 a A12 | 1.1 · 2 · 3 | A | 06/12 | 1 | 06/12 | Em andamento |
+| E | Issues, release v1.0, README e ensaio da defesa | 5 · 6 | C, D | 06/12 | 2 | 07/12 | Em andamento |
+| F | Entrega e defesa (marco) | 7 | E | 07/12 | 1 | 07/12 | A fazer |
 
 ## Caminho crítico
-**1 → 5 → 6 → 8 → 9 → 10 → 11.** Qualquer atraso no ambiente ou na implementação empurra tudo, porque não há folga. As atividades 2, 3, 4 e 7 têm folga, pois são documentos que podem ser feitos em paralelo à implementação.
+**A → B → C → E → F** (4 dias corridos, sem folga). A atividade D corre em paralelo a B e C e tem folga. O gráfico de barras está em `docs/gestao/Kit_Artefatos_EmprestaLab.xlsx` (aba A04).
