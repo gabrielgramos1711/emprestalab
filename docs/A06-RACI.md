@@ -1,14 +1,13 @@
 # A06 · Matriz RACI
 
-R = Responsável, A = Aprova, C = Consultado, I = Informado.
+R executa · A responde (um por linha) · C consultado · I informado.
 
-| Entrega | Gabriel | Prof. Uender Amaral |
-|---|---|---|
-| TAP, EAP, partes interessadas | R, A | I |
-| Backlog, BPMN, UML | R, A | C |
-| Código e testes | R, A | I |
-| Gerenciamento (A04 a A12) | R, A | C |
-| Release e documentação final | R, A | I |
-| Aceite e nota | I | R, A |
+| Entrega | Gabriel (GP, Dev e QA) | Prof. Uender Amaral | Responsável do laboratório | Solicitante |
+|---|---|---|---|---|
+| Plano do projeto (A01 a A12) | A/R | C | I | I |
+| Requisitos e regras (RN01 a RN03) | A/R | I | C | C |
+| Sistema, testes e pipeline | A/R | I | I | I |
+| Release v1.0 e documentação | A/R | I | I | I |
+| Aceite e nota | I | A/R | I | I |
 
-Como o projeto é individual, Gabriel acumula os papéis de gerente, analista, desenvolvedor e testador. O professor atua como patrocinador e avaliador.
+Equipe de 1 pessoa: não há vias de comunicação internas (n × (n − 1) = 0). Gabriel acumula os papéis de gerente, desenvolvedor e testador.
